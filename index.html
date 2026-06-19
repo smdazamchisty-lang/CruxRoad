@@ -7,7 +7,7 @@
     <style>
         /* --- DESIGN SYSTEM & PREMIUM TOKENS --- */
         :root {
-            --glass-bg: rgba(15, 23, 42, 0.65);
+            --glass-bg: rgba(15, 23, 42, 0.75);
             --glass-blur: blur(16px);
             --glass-border: rgba(255, 255, 255, 0.08);
             --accent-gold: #f59e0b;
@@ -40,7 +40,6 @@
             overflow: hidden;
         }
 
-        /* High-definition cinematic background image focusing on group touring */
         .premium-bg-wrapper::after {
             content: '';
             position: absolute;
@@ -56,7 +55,7 @@
         .master-navbar {
             position: relative;
             z-index: 10;
-            background: rgba(9, 13, 22, 0.8);
+            background: rgba(9, 13, 22, 0.85);
             backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--glass-border);
             padding: 12px 24px;
@@ -98,7 +97,7 @@
             cursor: pointer;
             font-weight: 600;
             font-size: 0.85rem;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            transition: all 0.3s ease;
         }
 
         .tab-btn.active-tab {
@@ -170,6 +169,7 @@
             display: flex;
             width: 100%;
             height: 100%;
+            position: relative;
         }
 
         .glass-sidebar {
@@ -194,7 +194,7 @@
         /* PREMIUM BUTTONS & INPUT GLASS ELEMENTS */
         .glass-input {
             width: 100%;
-            background: rgba(0, 0, 0, 0.4);
+            background: rgba(0, 0, 0, 0.5);
             border: 1px solid var(--glass-border);
             color: #fff;
             padding: 12px;
@@ -271,7 +271,6 @@
             overflow: hidden;
         }
 
-        /* Dynamic abstract neon road vector grid lines */
         .map-vector-overlay {
             position: absolute; width: 100%; height: 100%; opacity: 0.15;
             background-image: 
@@ -293,3 +292,5 @@
             animation: pulse-ring 2s infinite;
         }
 
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.5); }
